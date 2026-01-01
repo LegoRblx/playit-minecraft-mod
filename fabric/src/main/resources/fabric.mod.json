@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "playit_fabric",
+	"version": "${version}",
+	"name": "Playit Fabric",
+	"description": "Make your server (or lan world) public without port forwarding with a static IP",
+	"authors": [
+		"Maxomatic458"
+	],
+	"contact": {
+		"homepage": "https://github.com/maxomatic458/playit-minecraft-mod",
+		"sources": "https://github.com/maxomatic458/playit-minecraft-mod"
+	},
+	"license": "MIT License",
+	"icon": "assets/playit_fabric/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"server" : [
+			"gg.playit.playitfabric.PlayitFabric"
+		],
+		"client" : [
+			"gg.playit.playitfabric.PlayitFabric"
+		]
+	},
+	"mixins": [
+		"playit_fabric.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.14.6",
+		"fabric": "*",
+		"minecraft": ">=1.20",
+		"java": ">=17"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
